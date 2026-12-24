@@ -10,11 +10,6 @@ A 2-page Power BI report on Adventure Works product sales, redesigned for clarit
 |---|---|
 | ![Product Overview](images/page1-product-overview.png) | ![Category Profit](images/page2-category-profit.png) |
 
-**Mobile layouts**
-
-| Product Overview | Category Profit |
-|---|---|
-| ![Mobile: Product Overview](images/mobile-product-overview.png) | ![Mobile: Category Profit](images/mobile-category-profit.png) |
 
 ## Key findings
 
