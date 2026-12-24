@@ -76,8 +76,6 @@ Measures: `Revenue`, `Profit`, `Revenue YoY %`, `Profit Margin %`.
 └── images/
     ├── page1-product-overview.png
     ├── page2-category-profit.png
-    ├── mobile-product-overview.png
-    └── mobile-category-profit.png
 ```
 
 ## Tools
