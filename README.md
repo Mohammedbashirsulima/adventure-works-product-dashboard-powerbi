@@ -64,7 +64,7 @@ Measures: `Revenue`, `Profit`, `Revenue YoY %`, `Profit Margin %`.
 ## Repository contents
 
 ```
-├── Adventure-Works-Product-Dashboard.pbix
+├── Adventure-Works-Optimizing-a-dashboard - Portfolio
 ├── README.md
 └── images/
     ├── page1-product-overview.png
